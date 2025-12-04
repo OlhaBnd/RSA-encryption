@@ -1,0 +1,9 @@
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.csproj.AssemblyReference.cache
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.Properties.Resources.resources
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.csproj.GenerateResource.cache
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.csproj.CoreCompileInputs.cache
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\bin\Debug\RSA.exe.config
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\bin\Debug\RSA.exe
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\bin\Debug\RSA.pdb
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.exe
+C:\Users\Professional\Desktop\ok\4 курс\бпз\kp2\RSA\RSA\obj\Debug\RSA.pdb
